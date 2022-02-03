@@ -1,10 +1,7 @@
-ArgoCD GitOps Collection
+List of kustomization repositories
 
+https://github.com/redhat-cop/gitops-catalog
 
-| https://github.com/redhat-cop/gitops-catalog | collection of kustomization bases to deploy operators |
-| | |
-
-
-Policy Collection
+RHACM Policy
 
 [https://github.com/stolostron/policy-collection](https://github.com/stolostron/policy-collection)
