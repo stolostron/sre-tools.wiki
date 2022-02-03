@@ -4,7 +4,7 @@ List of kustomization repositories
 
 RHACM Policy
 
-[https://github.com/stolostron/policy-collection](https://github.com/stolostron/policy-collection)
+A comprehensive collection of managing your fleet using RHACM Policies - [https://github.com/stolostron/policy-collection](https://github.com/stolostron/policy-collection)
 
 Bare Metal
 
